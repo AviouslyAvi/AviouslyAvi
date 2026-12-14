@@ -19,8 +19,6 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 
 **A DAW in the browser that several people can work in at once** — one song, synced live, with a desktop app alongside. Currently in invite-only alpha.
 
-[![Join the alpha](https://img.shields.io/badge/Convergence-Join_the_alpha-1f6feb?style=flat-square)](https://convergencedaw.com/alpha/)
-
 `JavaScript` · `Web Audio` · `Node.js` · `Electron`
 
 ---
