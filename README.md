@@ -3,7 +3,7 @@
 
 I run identity, endpoint, and network operations for a Baltimore philanthropy — and spend my off-hours in a Proxmox cluster and Ableton.
 
-[![Website](https://img.shields.io/badge/Website-it.imavious.org-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](http://it.imavious.org)
+[![Website](https://img.shields.io/badge/Website-it.imavious.org-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://it.imavious.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Avi_Ben--Abram-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abenabram/)
 [![Email](https://img.shields.io/badge/Email-admin@lumorait.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:admin@lumorait.com)
 
@@ -15,13 +15,23 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 
 ---
 
+### 🚧 Now Building: Convergence
+
+**A DAW in the browser that several people can work in at once** — one song, synced live, with a desktop app alongside. Currently in invite-only alpha.
+
+[![Join the alpha](https://img.shields.io/badge/Convergence-Join_the_alpha-1f6feb?style=flat-square)](https://convergencedaw.com/alpha/)
+
+`JavaScript` · `Web Audio` · `Node.js` · `Electron`
+
+---
+
 ### About Me
 
 IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore foundation and across four AmLaw firms. Identity-first operator in **Okta + SSO/SAML, Cisco Meraki, Mosyle + ManageEngine**. Co-led a fleet-wide Cisco Umbrella rollout and root-caused a firm-wide Zoom outage at the IPv6 layer.
 
 - 🏢 **IT Systems Administrator** @ Annie E. Casey Foundation
-- 🛠️ **Principal Consultant** @ [Lumora IT](http://it.imavious.org) — networks, AV, endpoints for SMB / nonprofit clients
-- 🎚️ Off-hours: VST3 plugin development, Ableton, and a Proxmox cluster that refuses to stay simple
+- 🛠️ **Principal Consultant** @ [Lumora IT](https://it.imavious.org) — networks, AV, endpoints for SMB / nonprofit clients
+- 🎚️ Off-hours: building Convergence, VST3 plugin development, Ableton, and a Proxmox cluster that refuses to stay simple
 - ☁️ Run a handful of **VPS instances** hosting the servers and services that power the tools I build (relays, APIs, game servers, web apps)
 - 📍 Baltimore, MD
 
@@ -47,7 +57,7 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/AviouslyAvi/ableton-extensions"><b>ableton-extensions</b></a></td>
+      <td><b>ableton-extensions</b> <i>(private)</i></td>
       <td>Workspace for building Ableton Live extensions — headlined by <b>Similar Samples</b>, acoustic sample matching that drops matched takes straight into take lanes</td>
       <td>JS, Ableton Live API</td>
     </tr>
@@ -59,7 +69,7 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
     <tr>
       <td><b>Premonition-VST</b> <i>(private)</i></td>
       <td>Offline reverse-reverb riser generator — bake risers into audio without real-time processing</td>
-      <td>C, VST3 / AU / CLAP / AAX</td>
+      <td>C++, iPlug2, VST3 / AU / CLAP / AAX</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AviouslyAvi/MaxForLive-ParameterRandomizer"><b>MaxForLive-ParameterRandomizer</b></a></td>
@@ -119,7 +129,7 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
     </tr>
     <tr>
       <td><b>Avious-Webpage</b> <i>(private)</i></td>
-      <td>Avious Music — React + Vite single-page site with Gemini-powered AI features (backs <a href="http://it.imavious.org">imavious.org</a>)</td>
+      <td>Avious Music — React + Vite single-page site with Gemini-powered AI features (backs <a href="https://it.imavious.org">imavious.org</a>)</td>
       <td>JavaScript, React, Vite</td>
     </tr>
     <tr>
@@ -133,9 +143,19 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
       <td>TypeScript</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/AviouslyAvi/Guitar-and-Piano-Tutor"><b>Guitar-and-Piano-Tutor</b></a></td>
-      <td>Guitar + piano practice tooling</td>
-      <td>Python</td>
+      <td><a href="https://github.com/AviouslyAvi/music-tutor"><b>music-tutor</b></a></td>
+      <td>Guitar fretboard + piano tutors, with course material and printable PDF references</td>
+      <td>Next.js, Python</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/AviouslyAvi/chord-inversion-trainer"><b>chord-inversion-trainer</b></a></td>
+      <td>Hands-free chord inversion trainer for MIDI keyboards — live feedback, ear training, and weak-spot tracking</td>
+      <td>HTML, Web MIDI</td>
+    </tr>
+    <tr>
+      <td><b>Fretbuddy</b> <i>(private)</i></td>
+      <td>Rhythm game for learning every note on the guitar fretboard, played with a real guitar, MIDI, keyboard, or touch</td>
+      <td>HTML, browser pitch detection</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AviouslyAvi/Kinetic-Typo"><b>Kinetic-Typo</b></a></td>
@@ -217,8 +237,8 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
       <td>Cowork, Markdown</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/AviouslyAvi/learning-roadmap"><b>learning-roadmap</b></a></td>
-      <td>Public log of what I'm teaching myself — Linux/server admin, IaC, networking, game-server ops. Auto-updated nightly via CI.</td>
+      <td><b>learning-roadmap</b> <i>(private)</i></td>
+      <td>Log of what I'm teaching myself — Linux/server admin, IaC, networking, game-server ops. Auto-updated nightly via CI.</td>
       <td>HCL, Terraform, CI</td>
     </tr>
     <tr>
@@ -349,4 +369,4 @@ The lab is where I prototype the same patterns I run at work — identity, segme
 
 Open to IT engagements at foundation or mid-firm scale — identity + endpoint rollouts, network deployments, boardroom AV, Windows imaging. Also offering audio mixing, sound design, and music production lessons.
 
-🌐 [it.imavious.org](http://it.imavious.org) · 💼 [LinkedIn](https://www.linkedin.com/in/abenabram/) · ✉️ [admin@lumorait.com](mailto:admin@lumorait.com)
+🌐 [it.imavious.org](https://it.imavious.org) · 💼 [LinkedIn](https://www.linkedin.com/in/abenabram/) · ✉️ [admin@lumorait.com](mailto:admin@lumorait.com)
