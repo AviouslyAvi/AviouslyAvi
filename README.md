@@ -8,7 +8,7 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 [![Email](https://img.shields.io/badge/Email-admin@lumorait.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:admin@lumorait.com)
 
 ![IT Systems Administrator](https://img.shields.io/badge/IT_Systems_Administrator-Identity_·_Endpoint_·_Network_·_Security-2ea44f?style=flat-square)
-![Lumora IT](https://img.shields.io/badge/Principal_Consultant-Lumora_IT-7c3aed?style=flat-square)
+![Lumora IT](https://img.shields.io/badge/Co--founder-Lumora_IT-7c3aed?style=flat-square)
 ![Security+](https://img.shields.io/static/v1?label=CompTIA&message=Security%2B&color=CC0000&style=flat-square)
 ![A+](https://img.shields.io/static/v1?label=CompTIA&message=A%2B&color=CC0000&style=flat-square)
 ![AZ-900](https://img.shields.io/static/v1?label=Microsoft&message=AZ-900%20(in%20progress)&color=0078D4&style=flat-square&logo=microsoftazure&logoColor=white)
@@ -25,10 +25,10 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 
 ### About Me
 
-IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore foundation and across four AmLaw firms. Identity-first operator in **Okta + SSO/SAML, Cisco Meraki, Mosyle + ManageEngine**. Co-led a fleet-wide Cisco Umbrella rollout and root-caused a firm-wide Zoom outage at the IPv6 layer.
+IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore foundation and across four AmLaw firms. Identity-first operator in **Okta + SSO/SAML, Cisco Meraki, Mosyle + ManageEngine**. Co-led a fleet-wide Cisco Umbrella rollout and root-caused a foundation-wide Zoom outage at the IPv6 layer.
 
 - 🏢 **IT Systems Administrator** @ Annie E. Casey Foundation
-- 🛠️ **Principal Consultant** @ [Lumora IT](https://it.imavious.org) — networks, AV, endpoints for SMB / nonprofit clients
+- 🛠️ **Co-founder** @ [Lumora IT](https://lumorait.com) — networks, AV, endpoints for SMB / nonprofit clients
 - 🎚️ Off-hours: building Convergence, VST3 plugin development, Ableton, and a Proxmox cluster that refuses to stay simple
 - ☁️ Run a handful of **VPS instances** hosting the servers and services that power the tools I build (relays, APIs, game servers, web apps)
 - 📍 Baltimore, MD
