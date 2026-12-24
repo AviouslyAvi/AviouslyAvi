@@ -117,7 +117,7 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
   <tbody>
     <tr>
       <td><a href="https://github.com/AviouslyAvi/Watch-Party"><b>Watch-Party</b></a></td>
-      <td>Teleparty-style synchronized watch party for cineby.sc</td>
+      <td>Synchronized watch party: Chrome extension with a Cloudflare Worker relay</td>
       <td>TypeScript</td>
     </tr>
     <tr>
@@ -129,11 +129,6 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
       <td><b>Avious-Webpage</b> <i>(private)</i></td>
       <td>Avious Music — React + Vite single-page site with Gemini-powered AI features (backs <a href="https://it.imavious.org">imavious.org</a>)</td>
       <td>JavaScript, React, Vite</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Aspd-quiz"><b>Aspd-quiz</b></a></td>
-      <td>DSM-5-aligned ASPD self-reflection questionnaire — fully client-side scoring, no data leaves the browser</td>
-      <td>TypeScript</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AviouslyAvi/Guitar-Tutor"><b>Guitar-Tutor</b></a></td>
@@ -165,11 +160,6 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
       <td>Day — a calm, ADHD-friendly Notion-lite: local-first journal, tasks, and projects in one quiet workspace</td>
       <td>TypeScript</td>
     </tr>
-    <tr>
-      <td><b>Personal-Spending-Dashboard</b> <i>(private)</i></td>
-      <td>Local-only personal finance dashboard — log transactions, categorize, track accounts/income, visualize trends with Chart.js</td>
-      <td>Node.js, HTML/JS, Chart.js</td>
-    </tr>
   </tbody>
 </table>
 
@@ -196,11 +186,6 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
       <td><a href="https://github.com/AviouslyAvi/Stardew-Multiplayer-Server"><b>Stardew-Multiplayer-Server</b></a></td>
       <td>Dockerized Stardew Valley dedicated server with KasmVNC web access and cross-platform helper scripts</td>
       <td>Shell, Docker, KasmVNC</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Crossover-Trial-Script"><b>Crossover-Trial-Script</b></a></td>
-      <td>CrossOver trial-reset shell scripts for macOS</td>
-      <td>Shell, macOS</td>
     </tr>
     <tr>
       <td><b>Joja-Minecraft</b> <i>(private)</i></td>
