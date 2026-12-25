@@ -5,7 +5,7 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 
 [![Website](https://img.shields.io/badge/Website-it.imavious.org-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://it.imavious.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Avi_Ben--Abram-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abenabram/)
-[![Email](https://img.shields.io/badge/Email-admin@lumorait.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:admin@lumorait.com)
+[![Email](https://img.shields.io/badge/Email-avious@avious.co-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:avious@avious.co)
 
 ![IT Systems Administrator](https://img.shields.io/badge/IT_Systems_Administrator-Identity_·_Endpoint_·_Network_·_Security-2ea44f?style=flat-square)
 ![Lumora IT](https://img.shields.io/badge/Co--founder-Lumora_IT-7c3aed?style=flat-square)
@@ -352,4 +352,4 @@ The lab is where I prototype the same patterns I run at work — identity, segme
 
 Open to IT engagements at foundation or mid-firm scale — identity + endpoint rollouts, network deployments, boardroom AV, Windows imaging. Also offering audio mixing, sound design, and music production lessons.
 
-🌐 [it.imavious.org](https://it.imavious.org) · 💼 [LinkedIn](https://www.linkedin.com/in/abenabram/) · ✉️ [admin@lumorait.com](mailto:admin@lumorait.com)
+🌐 [it.imavious.org](https://it.imavious.org) · 💼 [LinkedIn](https://www.linkedin.com/in/abenabram/) · ✉️ [avious@avious.co](mailto:avious@avious.co)
