@@ -15,11 +15,25 @@ I run identity, endpoint, and network operations for a Baltimore philanthropy �
 
 ---
 
-### 🚧 Now Building: Convergence
+### 📊 The last year in numbers
 
-**A DAW in the browser that several people can work in at once** — one song, synced live, with a desktop app alongside. Currently in invite-only alpha.
+| 10,000+ | 1,400+ | 6,800+ |
+| :---: | :---: | :---: |
+| GitHub contributions | pull requests merged | commits to Convergence since October 2026 |
 
-`JavaScript` · `Web Audio` · `Node.js` · `Electron`
+Most of this work is in private repositories. I build with AI coding agents (Claude Code): I decide what gets built, test it, review it and ship it.
+
+---
+
+### 🚧 Now building: Convergence
+
+**A DAW in the browser that several people can work in at once.** One song, synced live, with a desktop app alongside. Currently in invite-only alpha.
+
+- Real-time sync: the server orders every edit, clients apply it at once and reconcile
+- Audio engine on Web Audio, with desktop builds in Electron
+- Runs on servers I set up and deploy to myself
+
+`JavaScript` · `Web Audio` · `Node.js` · `Socket.IO` · `Electron`
 
 ---
 
@@ -35,268 +49,27 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
 
 ---
 
-### 📜 Certifications
+### 🛠️ Selected projects
 
-[![CompTIA A+](https://img.shields.io/static/v1?label=CompTIA&message=A%2B%20%E2%80%94%20Earned&color=2ea44f&style=for-the-badge)](https://www.credly.com/badges/f2187817-d731-45c5-afcb-4be2aade86f8/public_url)
-[![CompTIA Security+](https://img.shields.io/static/v1?label=CompTIA&message=Security%2B%20%E2%80%94%20Earned&color=2ea44f&style=for-the-badge)](https://www.credly.com/badges/78cf48f4-8fe9-46cb-85b1-6b2f5060f443/public_url)
-[![Microsoft AZ-900](https://img.shields.io/static/v1?label=Microsoft&message=AZ-900%20%E2%80%94%20In%20Progress&color=0078D4&style=for-the-badge&logo=microsoftazure&logoColor=white)](#)
-
----
-
-### 🎚️ Audio & Music Production Projects
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Project</th>
-      <th width="55%">Description</th>
-      <th width="25%">Tech</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>ableton-extensions</b> <i>(private)</i></td>
-      <td>Workspace for building Ableton Live extensions — headlined by <b>Similar Samples</b>, acoustic sample matching that drops matched takes straight into take lanes</td>
-      <td>JS, Ableton Live API</td>
-    </tr>
-    <tr>
-      <td><b>ChainHost-VST</b> <i>(private)</i></td>
-      <td>JUCE VST3 plugin host with parallel processing chains, dry/wet mixing, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset browser</td>
-      <td>C++20, JUCE 8, VST3</td>
-    </tr>
-    <tr>
-      <td><b>Premonition-VST</b> <i>(private)</i></td>
-      <td>Offline reverse-reverb riser generator — bake risers into audio without real-time processing</td>
-      <td>C++, iPlug2, VST3 / AU / CLAP / AAX</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/MaxForLive-ParameterRandomizer"><b>MaxForLive-ParameterRandomizer</b></a></td>
-      <td>Max for Live device that randomizes any mapped Ableton parameter</td>
-      <td>Max for Live</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Stereo-Discord-Bot"><b>Stereo-Discord-Bot</b></a></td>
-      <td>Stereo audio routing into Discord voice channels via a bot account, with a macOS setup guide</td>
-      <td>macOS, BlackHole, Discord API</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Discord-Bot-Learning"><b>Discord-Bot-Learning</b></a> <i>(WIP)</i></td>
-      <td>Sandbox for learning Discord bot development end-to-end — gateway events, slash commands, voice, and deployment</td>
-      <td>Discord API</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Revis-cloud"><b>Revis-cloud</b></a></td>
-      <td>Multi-user music collaboration platform</td>
-      <td>HTML, Web</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Music-Portfolio"><b>Music-Portfolio</b></a></td>
-      <td>Personal music portfolio site</td>
-      <td>HTML, CSS</td>
-    </tr>
-    <tr>
-      <td><b>Avious-Documents</b> <i>(private)</i></td>
-      <td>Avious Music brand vault — brand foundation, launch-day copy, launch plan, pricing one-pager, outfit guide, DAW comparison, and a North Star template</td>
-      <td>Markdown, HTML, PDF</td>
-    </tr>
-  </tbody>
-</table>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**IT-Portfolio**](https://github.com/AviouslyAvi/IT-Portfolio) | My IT work, told as case studies ([live site](https://it.imavious.org)) | TypeScript |
+| [**Avious-Claude-Commands**](https://github.com/AviouslyAvi/Avious-Claude-Commands) | Claude Code plugin with my own slash commands and skills | JavaScript, Python |
+| [**Stardew-Multiplayer-Server**](https://github.com/AviouslyAvi/Stardew-Multiplayer-Server) | Dockerized dedicated game server with browser access | Docker, Shell |
+| [**chord-inversion-trainer**](https://github.com/AviouslyAvi/chord-inversion-trainer) | Hands-free chord practice for MIDI keyboards | Web MIDI |
+| [**MaxForLive-ParameterRandomizer**](https://github.com/AviouslyAvi/maxforlive-parameter-randomizer) | Randomizes any mapped Ableton parameter | Max for Live |
+| [**Peak-Run-Save**](https://github.com/AviouslyAvi/Peak-Run-Save) | Game mod that saves and restores a run | C#, BepInEx |
+| **ChainHost** *(private)* | VST3 plugin host with parallel chains, macros and LFOs | C++20, JUCE |
+| **Premonition** *(private)* | Reverse-reverb riser plugin | C++, iPlug2 |
 
 ---
 
-### 🌐 Web & App Projects
+### 🏠 Home lab and servers
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Project</th>
-      <th width="55%">Description</th>
-      <th width="25%">Tech</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Watch-Party"><b>Watch-Party</b></a></td>
-      <td>Synchronized watch party: Chrome extension with a Cloudflare Worker relay</td>
-      <td>TypeScript</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/IT-Portfolio"><b>IT-Portfolio</b></a></td>
-      <td>IT systems administration portfolio site</td>
-      <td>TypeScript</td>
-    </tr>
-    <tr>
-      <td><b>Avious-Webpage</b> <i>(private)</i></td>
-      <td>Avious Music — React + Vite single-page site with Gemini-powered AI features (backs <a href="https://it.imavious.org">imavious.org</a>)</td>
-      <td>JavaScript, React, Vite</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Guitar-Tutor"><b>Guitar-Tutor</b></a></td>
-      <td>Guitar tutoring web app</td>
-      <td>TypeScript</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/music-tutor"><b>music-tutor</b></a></td>
-      <td>Guitar fretboard + piano tutors, with course material and printable PDF references</td>
-      <td>Next.js, Python</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/chord-inversion-trainer"><b>chord-inversion-trainer</b></a></td>
-      <td>Hands-free chord inversion trainer for MIDI keyboards — live feedback, ear training, and weak-spot tracking</td>
-      <td>HTML, Web MIDI</td>
-    </tr>
-    <tr>
-      <td><b>Fretbuddy</b> <i>(private)</i></td>
-      <td>Rhythm game for learning every note on the guitar fretboard, played with a real guitar, MIDI, keyboard, or touch</td>
-      <td>HTML, browser pitch detection</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Kinetic-Typo"><b>Kinetic-Typo</b></a></td>
-      <td>Remotion video sketch — kinetic typography rendered to MP4</td>
-      <td>TypeScript, Remotion</td>
-    </tr>
-    <tr>
-      <td><b>day-app</b> <i>(private)</i></td>
-      <td>Day — a calm, ADHD-friendly Notion-lite: local-first journal, tasks, and projects in one quiet workspace</td>
-      <td>TypeScript</td>
-    </tr>
-  </tbody>
-</table>
-
-
----
-
-### 🎮 Games & Mods
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Project</th>
-      <th width="55%">Description</th>
-      <th width="25%">Tech</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Peak-Run-Save"><b>Peak-Run-Save</b></a></td>
-      <td>BepInEx mod for the climbing game PEAK that saves/restores run state</td>
-      <td>C#, BepInEx</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Stardew-Multiplayer-Server"><b>Stardew-Multiplayer-Server</b></a></td>
-      <td>Dockerized Stardew Valley dedicated server with KasmVNC web access and cross-platform helper scripts</td>
-      <td>Shell, Docker, KasmVNC</td>
-    </tr>
-    <tr>
-      <td><b>Joja-Minecraft</b> <i>(private)</i></td>
-      <td>Configuration backup for a Paper 26.1.2 Minecraft server (configs + plugins only; world/JAR excluded)</td>
-      <td>Paper, Java, Batch</td>
-    </tr>
-  </tbody>
-</table>
-
-
----
-
-### 🔌 Developer Tools & Workspaces
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Project</th>
-      <th width="55%">Description</th>
-      <th width="25%">Tech</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AviouslyAvi/Avious-Claude-Commands"><b>Avious-Claude-Commands</b></a></td>
-      <td>Consolidated Claude Code plugin holding every Avious-prefixed slash command and skill — Cowork workspace routing (handoff / resume / log / close / scaffold / optimizer), prompt utilities, GPT-Polish, yt-transcript, Bandung kos search</td>
-      <td>Python, Claude Code plugin</td>
-    </tr>
-    <tr>
-      <td><b>General-Research</b> <i>(private)</i></td>
-      <td>Cowork research workspace — three-layer routing structure (foundation, sources, notes, syntheses) with a Notion workspace handoff, used for cross-domain research projects</td>
-      <td>Cowork, Markdown</td>
-    </tr>
-    <tr>
-      <td><b>learning-roadmap</b> <i>(private)</i></td>
-      <td>Log of what I'm teaching myself — Linux/server admin, IaC, networking, game-server ops. Auto-updated nightly via CI.</td>
-      <td>HCL, Terraform, CI</td>
-    </tr>
-    <tr>
-      <td><b>claude-smb-workshop</b> <i>(private)</i></td>
-      <td>Claude-for-SMB workshop workspace — three-layer routing structure teaching the 4Ds framework, repeatable recipes, and hands-on exercises</td>
-      <td>Markdown, Cowork</td>
-    </tr>
-    <tr>
-      <td><b>lazy-by-design</b> <i>(private)</i></td>
-      <td>Lazy by Design — studio workspace spanning brand, offerings, business-ops, learning, and session handoffs</td>
-      <td>Markdown, Cowork</td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-### 📓 IT Runbooks & Notes
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Project</th>
-      <th width="55%">Description</th>
-      <th width="25%">Tech</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Proxmox</b> <i>(private)</i></td>
-      <td>Personal Proxmox runbook collection — Tailscale setup, Nextcloud SaaS exposure, macOS quirks, certificate fixes</td>
-      <td>Proxmox, PDF notes</td>
-    </tr>
-    <tr>
-      <td><b>Zoom-Training-Project</b> <i>(private)</i></td>
-      <td>Zoom Rooms / AV training materials and rollout notes</td>
-      <td>Docs, AV</td>
-    </tr>
-  </tbody>
-</table>
-
-
----
-
-### 🏠 Home Lab
-
-A personal **Proxmox cluster** that's grown into a small private cloud:
-
-**Hypervisor & orchestration**
-- 🖧 **Proxmox VE** cluster running mixed VM + LXC workloads, snapshots, scheduled backups, and live migration between nodes
-- 🐳 **Docker + Docker Compose** managed through **Portainer** for one-pane visibility across container stacks
-- 💾 **Unraid** secondary node handling bulk storage (parity-protected array + cache pool) and a separate Docker stack for media + game servers
-
-**Networking & DNS**
-- 🛡️ **pfSense** as edge router/firewall — VLAN segmentation, traffic shaping, IDS/IPS, isolated IoT/guest networks
-- 🕳️ **PiHole** as network-wide DNS sinkhole for ad/tracker blocking + custom local DNS records
-- 🔐 **Tailscale** mesh VPN for zero-config remote access to lab nodes and services
-- ☁️ **Cloudflare DNS + Tunnels** fronting publicly exposed services (no open inbound ports on the WAN)
-
-**Virtual machines**
-- 🪟 **Windows VMs** with **GPU passthrough** (PCIe IOMMU) for gaming, music production (Ableton + VST development), and Adobe workloads
-- 🍎 **macOS VMs** for cross-platform plugin testing (ChainHost ships VST3 + standalone on macOS)
-- 🐧 **Debian / Linux VMs** running the Docker host, dev environments, and dedicated app servers
-
-**Self-hosted services**
-- 🎮 **Stardew Valley multiplayer server** — Dockerized on Debian with **KasmVNC** for web-based access, GPU passthrough, persistent volume mounts, and cross-platform Shell / PowerShell / Batch helper scripts
-- 🎥 **nginx-RTMP** stream relay (originally built for a community org — POE IP camera feed relayed across floors and out to the public site)
-- 📺 Media stack (Plex/Jellyfin + the *arr suite) on Unraid
-- 🔄 Scheduled off-site backups + monitoring/alerting
-
-**Cloud / VPS**
-- ☁️ A handful of **VPS instances** running the always-on servers and services that power the tools I build — WebSocket/relay backends, APIs, dedicated game servers, and public-facing web apps — so they stay up independent of the home lab. Hardened with key-only SSH, firewalling, and reverse proxies fronting each service.
-
-**Why I built it**
-The lab is where I prototype the same patterns I run at work — identity, segmentation, monitoring, lifecycle automation — without anyone's SLA on the line. Most of what shows up in my day job's runbooks was tested here first.
+- **Proxmox VE** cluster running VMs and containers, with scheduled backups
+- **pfSense** firewall with VLANs, **Pi-hole** DNS, **Tailscale** remote access, **Cloudflare** tunnels
+- **Docker** hosts, an **Unraid** storage node, Windows, macOS and Linux VMs
+- **VPS** servers for the apps I ship, hardened with key-only SSH, firewalls and reverse proxies
 
 ---
 
@@ -338,13 +111,6 @@ The lab is where I prototype the same patterns I run at work — identity, segme
 ![Zoom](https://img.shields.io/badge/Zoom_Rooms-2D8CFF?style=flat-square&logo=zoom&logoColor=white)
 ![Teams](https://img.shields.io/badge/MS_Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
 ![OBS](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)
-
----
-
-### 📊 GitHub
-
-![Avi's GitHub stats](https://aviouslyavi-grs.vercel.app/api?username=AviouslyAvi&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://aviouslyavi-grs.vercel.app/api/top-langs/?username=AviouslyAvi&layout=compact&hide_border=true)
 
 ---
 
