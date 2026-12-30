@@ -55,7 +55,7 @@ IT Systems Administrator with **4+ years on mixed-OS fleets** at a Baltimore fou
 | --- | --- | --- |
 | [**IT-Portfolio**](https://github.com/AviouslyAvi/IT-Portfolio) | My IT work, told as case studies ([live site](https://it.imavious.org)) | TypeScript |
 | [**Avious-Claude-Commands**](https://github.com/AviouslyAvi/Avious-Claude-Commands) | Claude Code plugin with my own slash commands and skills | JavaScript, Python |
-| [**Stardew-Multiplayer-Server**](https://github.com/AviouslyAvi/Stardew-Multiplayer-Server) | Dockerized dedicated game server with browser access | Docker, Shell |
+| [**Stardew-Multiplayer-Server**](https://github.com/AviouslyAvi/Stardew-Multiplayer-Server) | My fork of DaanSelen/stardew-multiplayer, with Docker helper scripts and setup guides | Docker, Shell |
 | [**chord-inversion-trainer**](https://github.com/AviouslyAvi/chord-inversion-trainer) | Hands-free chord practice for MIDI keyboards | Web MIDI |
 | [**MaxForLive-ParameterRandomizer**](https://github.com/AviouslyAvi/maxforlive-parameter-randomizer) | Randomizes any mapped Ableton parameter | Max for Live |
 | [**Peak-Run-Save**](https://github.com/AviouslyAvi/Peak-Run-Save) | Game mod that saves and restores a run | C#, BepInEx |
